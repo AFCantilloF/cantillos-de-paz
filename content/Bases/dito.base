@@ -68,3 +68,17 @@ views:
     order: []
     cardSize: 260
     image: note.Cover
+  - type: cards
+    name: Escritura
+    filters:
+      and:
+        - Categories.contains(link("Escritura"))
+    groupBy:
+      property: Categories
+      direction: ASC
+    sort:
+      - property: Rank
+        direction: ASC
+    image: note.Cover
+    imageAspectRatio: 1
+    cardSize: 260

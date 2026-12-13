@@ -6,8 +6,7 @@ title: Home
 </a>
 
 ¡[[שלום|Shalom]] alechem, bienvenido a mi Cerebro Digital!
-
-![[dito.base#CategoriesRank]]
+![[dito.base#Escritura]]
 
 <head>
 <style>

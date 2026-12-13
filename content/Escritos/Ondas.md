@@ -1,8 +1,8 @@
 ---
 Creado: 2026-06-09
 Categories:
+  - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
-  - "[[Tzeviah]]"
 Rank: 1
 ---
 # Ondas

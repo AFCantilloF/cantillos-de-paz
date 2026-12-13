@@ -1,6 +1,7 @@
 ---
 Creado: 2026-09-10
 Categories:
+  - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 11
 ---

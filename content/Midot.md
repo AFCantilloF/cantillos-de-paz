@@ -1,6 +1,7 @@
 ---
 Categories:
   - "[[Ética y Moral]]"
+publish:
 ---
 
 # Medidas

@@ -1,14 +1,15 @@
 ---
 Creado: 2026-09-09
 Categories:
+  - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 10
 ---
 # Fotones
-Sin fotones, no hay electromagnetismo,
-sin electromagnetismo, no hay luz.
+Sin fotones no hay electromagnetismo,
+sin electromagnetismo, luz.
 
-Si veo,
+Si veo
 es porque hay un sinfín de fotones danzando en mi fragmentada retina,
 porque no hay vacío,
 porque no estoy vacío.

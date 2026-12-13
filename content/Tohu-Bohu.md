@@ -1,6 +1,5 @@
 ---
 Categories:
-  - "[[Escritura]]"
 Cover:
 Rank:
 ---

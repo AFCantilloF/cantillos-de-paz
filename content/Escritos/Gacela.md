@@ -1,8 +1,8 @@
 ---
 Creado: 2020-07-06
 Categories:
+  - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
-  - "[[Tzeviah]]"
 Rank: 1
 ---
 # Gacela
