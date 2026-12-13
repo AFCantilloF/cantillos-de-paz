@@ -9,7 +9,6 @@ publish: true
 ¡Bienvenido a mi Cerebro Digital!
 ![[dito.base#Categories]]
 
-![[Tohu-Bohu]]
 
 <head>
 <style>

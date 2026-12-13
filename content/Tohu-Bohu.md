@@ -1,5 +1,6 @@
 ---
 Categories:
+  - "[[Escritura]]"
 Cover:
 Rank: 2
 publish: true
