@@ -1,7 +1,7 @@
 ---
 Categories:
 Cover:
-Rank:
+Rank: 2
 ---
 # Tohu-Bohu
 Tohu-Bohu: "Sin forma en el Abismo", es una colección de poemas perdidos en el caos abisal de mi Segundo Cerebro.

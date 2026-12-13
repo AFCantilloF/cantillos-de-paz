@@ -9,4 +9,4 @@ Rank: 1
 
 > [!Warning] Poemas y cuentos con derecho de autor.
 
-![[dito.base#Categories]]
+![[dito.base#Escritura]]

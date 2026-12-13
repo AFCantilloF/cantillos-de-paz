@@ -4,7 +4,6 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 4
-Cover: "[[MTQN-PRVH TortaZucchini-V01.png]]"
 ---
 # Tortas Hogareñas
 Lo que más me falta son sus tortas,
