@@ -1,12 +1,15 @@
 ---
 title: Home
+publish: true
 ---
 <a>
 <img src="./MUL/banner-2.svg" width="1140" height="416" Class="flex">
 </a>
 
-¡[[שלום|Shalom]] alechem, bienvenido a mi Cerebro Digital!
-![[dito.base#Escritura]]
+¡Bienvenido a mi Cerebro Digital!
+![[dito.base#Categories]]
+
+![[Tohu-Bohu]]
 
 <head>
 <style>

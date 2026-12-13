@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 1
+publish: true
 ---
 # Gacela
 Anhele el Eterno, bendito es;

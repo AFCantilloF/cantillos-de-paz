@@ -3,6 +3,7 @@ Categories:
   - "[[content/index|index]]"
 Cover:
 Rank: 8
+publish: true
 ---
 # Valores Esenciales
 >Los siguientes son la intención interna que busco imbuir en cada uno de mis actos diarios.

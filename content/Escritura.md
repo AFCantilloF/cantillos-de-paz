@@ -3,6 +3,7 @@ Categories:
   - "[[content/index]]"
 Cover:
 Rank: 1
+publish:
 ---
 # Escritura
 >Espacio donde colecciono los borradores de poemas y cuentos cortos que aún no encuentran cause.

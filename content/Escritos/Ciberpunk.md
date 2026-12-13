@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 6
+publish: true
 ---
 # Ciberpunk
 Las sociedades ciberpunk,

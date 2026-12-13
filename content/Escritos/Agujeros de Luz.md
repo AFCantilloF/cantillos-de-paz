@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 9
+publish: true
 ---
 # Agujeros de Luz
 Me veo persiguiendo agujeros de luz que aparecen en mi habitación oscura, durante cada ciclo se apagan cuando los alcanzo. Entonces, vuelvo a la penumbra sin entender como escapar.

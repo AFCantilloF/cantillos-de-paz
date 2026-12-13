@@ -1,6 +1,7 @@
 ---
 Categories:
   - "[[Parashat]]"
+publish: true
 ---
 # בראשית (Génesis)
 

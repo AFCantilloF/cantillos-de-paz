@@ -4,6 +4,7 @@ Categories:
   - "[[Blog]]"
 tags:
   - 
+publish: true
 Cover: "[[SFR-CNTLLSSGD 02-CaerFondoAbismo.png]]"
 ---
 # Caer al fondo del abismo y la fuerza que yace en la oscuridad

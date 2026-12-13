@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 1
+publish: true
 ---
 # Ondas
 Ojalá la hubiese abrazado suficiente...

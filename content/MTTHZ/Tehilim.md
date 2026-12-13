@@ -1,6 +1,7 @@
 ---
 Categories:
   - "[[Tanaj]]"
+publish: true
 ---
 # Salmos
 

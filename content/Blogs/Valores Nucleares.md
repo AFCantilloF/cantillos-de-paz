@@ -3,6 +3,7 @@ Creado: 2024-08-01
 Categories:
   - "[[Blog]]"
   - "[[Midot]]"
+publish: true
 Cover: "[[SFR-CNTLLSSGD 01-ValoresNucleares.png]]"
 ---
 # Valores Nucleares

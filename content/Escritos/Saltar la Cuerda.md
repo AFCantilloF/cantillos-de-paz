@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 3
+publish: true
 ---
 # Saltar la Cuerda
 Vivir aislado es mi nueva costumbre.

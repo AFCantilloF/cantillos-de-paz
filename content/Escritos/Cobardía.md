@@ -4,6 +4,7 @@ Categories:
   - "[[Escritura]]"
   - "[[Tohu-Bohu]]"
 Rank: 5
+publish: true
 ---
 # Cobardía
 ¿Dónde yace el vigor y la chispa ancestral
