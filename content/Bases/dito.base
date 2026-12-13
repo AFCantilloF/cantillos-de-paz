@@ -73,9 +73,6 @@ views:
     filters:
       and:
         - Categories.contains(link("Escritura"))
-    groupBy:
-      property: Categories
-      direction: ASC
     sort:
       - property: Rank
         direction: ASC
