@@ -46,7 +46,7 @@ views:
       - file.name
     sort:
       - property: Rank
-        direction: ASC
+        direction: DESC
     image: note.Cover
     imageAspectRatio: 1
     cardSize: 210
