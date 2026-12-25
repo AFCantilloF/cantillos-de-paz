@@ -4,6 +4,7 @@ Categories:
   - "[[Blog]]"
 publish: true
 Cover: "[[SFR-CNTLLSSGD 03-Minombre.png]]"
+Rank: 3
 ---
 # Mi nombre
 Existen regalos que son hermosos y ya. Otros, que por la naturaleza de quién nos los entrega, los valoramos sin importar su forma. El de hoy es un reto a duelo, un opositor rugiendo a mis capas de plomo buscando finalizar mi metamorfosis.
