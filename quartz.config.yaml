@@ -16,9 +16,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      title: Special Elite
-      header: Special Elite
-      body: Special Elite
+      title: Source Code Pro
+      header: Frank Ruhl Libre
+      body: Source Code Pro
       code: IBM Plex Mono
     colors:
       lightMode:
