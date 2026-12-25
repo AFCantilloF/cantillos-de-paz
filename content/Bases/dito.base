@@ -66,6 +66,9 @@ views:
       and:
         - list(Categories).contains(this)
     order: []
+    sort:
+      - property: Rank
+        direction: ASC
     cardSize: 260
     image: note.Cover
   - type: cards
