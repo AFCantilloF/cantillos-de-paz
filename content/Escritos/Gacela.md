@@ -2,7 +2,7 @@
 Creado: 2020-07-06
 Categories:
   - "[[Tohu-Bohu]]"
-Rank: 1
+Rank: 2
 publish: true
 ---
 # Gacela

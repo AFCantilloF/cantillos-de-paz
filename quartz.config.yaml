@@ -16,9 +16,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      title: Source Code Pro
-      header: Frank Ruhl Libre
-      body: Source Code Pro
+      title: Comfortaa
+      header: Comfortaa
+      body: Comfortaa
       code: IBM Plex Mono
     colors:
       lightMode:
