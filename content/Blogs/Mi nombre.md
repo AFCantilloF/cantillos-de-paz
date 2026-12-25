@@ -8,9 +8,9 @@ Cover: "[[SFR-CNTLLSSGD 03-Minombre.png]]"
 # Mi nombre
 Existen regalos que son hermosos y ya. Otros, que por la naturaleza de quién nos los entrega, los valoramos sin importar su forma. El de hoy es un reto a duelo, un opositor rugiendo a mis capas de plomo buscando finalizar mi metamorfosis.
 
-Mi nombre es: Andrés Felipe. No recuerdo una vez que me haya identificado con el significado de estos nombres; Andrés: Hombre viril, fuerte y valiente.^[https://es.wikipedia.org/wiki/Felipe] Felipe: Amante de los caballos, amor al caballo.^[https://es.wikipedia.org/wiki/Andr%C3%A9s] Y aun así, les he cargado a cuestas como un deseo incumplido que mi madre pidió para su primer hijo.
+Mi nombre es: Andrés Felipe. No recuerdo una vez que me haya identificado con el significado de estos nombres; Andrés: Hombre viril, fuerte y valiente.[^1] Felipe: Amante de los caballos, amor al caballo.[^2] Y aun así, les he cargado a cuestas como un deseo incumplido que mi madre pidió para su primer hijo.
 
-En hebreo la palabra nombre: *Shem*, שם, comparte raíz con *meshima*, מְשִׁימָה: objetivo, misión, trabajo^[https://www.sefaria.org/Klein_Dictionary%2C_%D7%A9%D7%82%D7%99%D7%9D.1?lang=bi&with=all&lang2=en]; insinuando que el nombre da una dirección, un entendimiento del propósito que una persona tiene al descender al mundo.
+En hebreo la palabra nombre: *Shem*, שם, comparte raíz con *meshima*, מְשִׁימָה: objetivo, misión, trabajo [^3]; insinuando que el nombre da una dirección, un entendimiento del propósito que una persona tiene al descender al mundo.
 
 Durante un par de años he intentado hacer ingeniería inversa a mi esencia, indagar en mi subconsciente por rastros de mi propósito y, a partir de allí, encontrar un nombre; un con junto de palabras que la refleje cada vez que me presento. En principio, varias cáscaras de impureza bloqueaban mi propia visión interna, fue después de hacer una introspección personal y de reconocer mis [[Valores Esenciales]] que fui capaz de verme frente a conceptos que empezaban a dilucidar partes de mi esencia. Sin embargo, hacer ingeniería inversa es dejar de vivir, quedarte en un loop DEVOPS, tratar de solucionar lo supraconsciente con la razón.
 
@@ -22,3 +22,8 @@ Gracias querida Sarah por la obra creativa de tus manos, por cada brochazo y gra
 
 ![[SFR-CNTLLSSGD 03-Minombre-B01.png]]
 
+[^1]: https://es.wikipedia.org/wiki/Felipe
+
+[^2]: https://es.wikipedia.org/wiki/Andr%C3%A9s
+
+[^3]: https://www.sefaria.org/Klein_Dictionary%2C_%D7%A9%D7%82%D7%99%D7%9D.1?lang=bi&with=all&lang2=en
