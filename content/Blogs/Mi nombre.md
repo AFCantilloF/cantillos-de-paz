@@ -2,6 +2,7 @@
 Creado: 2024-17-07
 Categories:
   - "[[Blog]]"
+  - "[[content/index|index]]"
 publish: true
 Cover: "[[SFR-CNTLLSSGD 03-Minombre.png]]"
 Rank: 3
@@ -15,7 +16,7 @@ En hebreo la palabra nombre: *Shem*, שם, comparte raíz con *meshima*, מְש�
 
 Durante un par de años he intentado hacer ingeniería inversa a mi esencia, indagar en mi subconsciente por rastros de mi propósito y, a partir de allí, encontrar un nombre; un con junto de palabras que la refleje cada vez que me presento. En principio, varias cáscaras de impureza bloqueaban mi propia visión interna, fue después de hacer una introspección personal y de reconocer mis [[Valores Esenciales]] que fui capaz de verme frente a conceptos que empezaban a dilucidar partes de mi esencia. Sin embargo, hacer ingeniería inversa es dejar de vivir, quedarte en un loop DEVOPS, tratar de solucionar lo supraconsciente con la razón.
 
-Dicen los sabios de la Torah, que cuando los padres van a poner el nombre a sus hijos un tipo de sabiduría única desciende a ellos y que esta les permite discernir ese objetivo oculto. Sé que mi esencia esta por encima del nombre, que este es solo una herramienta más para realizar el trabajo por el que descendí a este mundo y que no necesariamente limita mi accionar; sin embargo, pensaba que lo necesitaba para poder avanzar.
+Dicen los sabios de la Torah, que cuando los padres van a poner el nombre a sus hijos un tipo de sabiduría única desciende a ellos y que esta les permite discernir ese objetivo oculto. Sé, que mi esencia esta por encima del nombre, que este es solo una herramienta más para realizar el trabajo por el que descendí a este mundo y que no necesariamente limita mi accionar; sin embargo, pensaba que lo necesitaba para poder avanzar.
 
 Un león impera, en nuestro imaginario popular, sobre las bestias salvajes. Hoy es un deseo más de proyectar fuerza, vigor, valentía y liderazgo. Un deseo que se une a mi nombre como plegaria para encontrar un nuevo horizonte, el movimiento necesario para fluir y detener mi estancamiento. Quiera el Santo, Bendito es, concedérmelo en estos tiempos de incertidumbre y duda de mi propio valor.
 

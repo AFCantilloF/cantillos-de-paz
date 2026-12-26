@@ -2,6 +2,7 @@
 Creado: 2026-09-08
 Categories:
   - "[[Tohu-Bohu]]"
+  - "[[content/index|index]]"
 Rank: 8
 publish: true
 ---

@@ -14,6 +14,7 @@ views:
     order:
       - file.ctime
       - file.name
+      - Categories
     rowHeight: medium
     columnSize:
       file.ctime: 184
@@ -22,6 +23,9 @@ views:
     filters:
       and:
         - list(Categories).contains(this)
+    groupBy:
+      property: Categories
+      direction: ASC
     order:
       - file.name
     sort:
