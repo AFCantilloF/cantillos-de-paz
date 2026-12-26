@@ -2,7 +2,6 @@
 Creado: 2024-17-07
 Categories:
   - "[[Blog]]"
-  - "[[content/index|index]]"
 publish: true
 Cover: "[[SFR-CNTLLSSGD 03-Minombre.png]]"
 Rank: 3

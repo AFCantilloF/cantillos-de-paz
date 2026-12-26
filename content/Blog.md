@@ -1,7 +1,6 @@
 ---
 Categories:
   - "[[content/index|index]]"
-  - "[[content/index]]"
 Cover:
 Rank: 2
 publish: true

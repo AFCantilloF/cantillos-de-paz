@@ -48,6 +48,7 @@ views:
         - list(Categories).contains(this)
     order:
       - file.name
+      - Categories
     sort:
       - property: Rank
         direction: DESC
@@ -86,3 +87,23 @@ views:
     image: note.Cover
     imageAspectRatio: 1
     cardSize: 260
+  - type: cards
+    name: BlogIndex
+    filters:
+      and:
+        - Categories == ["[[Blog]]"]
+    sort:
+      - property: Rank
+        direction: ASC
+    cardSize: 260
+    image: note.Cover
+  - type: cards
+    name: THBH-Index
+    filters:
+      and:
+        - Categories == link("Tohu-Bohu")
+    sort:
+      - property: Rank
+        direction: DESC
+    cardSize: 260
+    image: note.Cover

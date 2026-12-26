@@ -8,6 +8,13 @@ publish: true
 
 ¡Bienvenido a mi Cerebro Digital!
 ![[dito.base#Categories]]
+## Mi Blog
+>Espacio donde colecciono los escritos extraídos desde la bóveda de mi segundo cerebro. 
+![[dito.base#BlogIndex]]
+## Mis Poemas
+>Tohu-Bohu: "Sin forma en el Abismo", es una colección de poemas perdidos en el caos abisal de mi Segundo Cerebro.
+
+![[dito.base#THBH-Index]]
 
 
 <head>

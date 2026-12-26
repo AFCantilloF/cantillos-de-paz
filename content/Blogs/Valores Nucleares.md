@@ -2,7 +2,6 @@
 Creado: 2024-08-01
 Categories:
   - "[[Blog]]"
-  - "[[content/index|index]]"
 publish: true
 Cover: "[[SFR-CNTLLSSGD 01-ValoresNucleares.png]]"
 ---

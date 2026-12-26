@@ -2,7 +2,6 @@
 Creado: 2026-07-28
 Categories:
   - "[[Blog]]"
-  - "[[content/index|index]]"
 tags:
   - 
 publish: true
