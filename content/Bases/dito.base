@@ -29,11 +29,11 @@ views:
     order:
       - file.name
     sort:
-      - property: file.basename
+      - property: Rank
         direction: ASC
     image: note.Cover
     imageAspectRatio: 1
-    cardSize: 210
+    cardSize: 260
   - type: cards
     name: Recetas
     filters:
